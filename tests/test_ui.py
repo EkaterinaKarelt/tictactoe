@@ -214,7 +214,17 @@ class GameWindowTests(unittest.TestCase):
         self.assertEqual(self.game.match.result, "X")
         tap("space")
         self.check_empty(1, 0)
+        tap("1")
+        self.assertEqual(self.game.match.board[0], "X")
+        self.assertEqual(self.game.match.turn, "O")
 
+        tap("1")
+        self.assertEqual(self.game.match.board, ("X",) + ("",) * 8)
+        self.assertEqual(self.game.match.turn, "O")
+
+        tap("5")
+        self.assertEqual(self.game.match.board[4], "O")
+        self.assertEqual(self.game.match.turn, "X")
 
 if __name__ == "__main__":
     unittest.main()
