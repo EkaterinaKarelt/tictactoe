@@ -1,0 +1,23 @@
+# Локальные настройки и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.env
+.env.*
+Thumbs.db
+.DS_Store
+
+# Промежуточные файлы и автономная сборка
+/build/
+/dist/
+/runtime/
+*.spec
+*.exe
+*.bundle
+*.zip
+*.log

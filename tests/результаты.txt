@@ -1,0 +1,26 @@
+﻿test_all_winning_lines (test_logic.MatchTests.test_all_winning_lines) ... ok
+test_alternating_turns (test_logic.MatchTests.test_alternating_turns) ... ok
+test_draw_preserves_score (test_logic.MatchTests.test_draw_preserves_score) ... ok
+test_either_player_can_win_match_and_restart (test_logic.MatchTests.test_either_player_can_win_match_and_restart) ... ok
+test_initial_state (test_logic.MatchTests.test_initial_state) ... ok
+test_rejected_moves_do_not_change_state (test_logic.MatchTests.test_rejected_moves_do_not_change_state) ... ok
+test_round_lock_and_next_round (test_logic.MatchTests.test_round_lock_and_next_round) ... ok
+test_win_on_last_move_with_two_lines_scores_once (test_logic.MatchTests.test_win_on_last_move_with_two_lines_scores_once) ... ok
+test_all_positions (test_positions.PositionTests.test_all_positions) ... ok
+test_help_and_sound (test_ui.GameWindowTests.test_help_and_sound) ... ok
+test_keyboard (test_ui.GameWindowTests.test_keyboard) ... ok
+test_return_to_menu (test_ui.GameWindowTests.test_return_to_menu) ... ok
+test_tc01_start (test_ui.GameWindowTests.test_tc01_start) ... ok
+test_tc02_start_and_resize (test_ui.GameWindowTests.test_tc02_start_and_resize) ... ok
+test_tc03_turns (test_ui.GameWindowTests.test_tc03_turns) ... ok
+test_tc04_occupied (test_ui.GameWindowTests.test_tc04_occupied) ... ok
+test_tc05_row_column_and_lock (test_ui.GameWindowTests.test_tc05_row_column_and_lock) ... ok
+test_tc06_diagonals (test_ui.GameWindowTests.test_tc06_diagonals) ... ok
+test_tc07_draw (test_ui.GameWindowTests.test_tc07_draw) ... ok
+test_tc08_match_point (test_ui.GameWindowTests.test_tc08_match_point) ... ok
+test_tc09_restart_and_exit (test_ui.GameWindowTests.test_tc09_restart_and_exit) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 9.924s
+
+OK
